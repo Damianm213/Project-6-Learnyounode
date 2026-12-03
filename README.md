@@ -8,13 +8,13 @@ All 13 exercises have been completed and successfully passed the learnyounode ve
 
 ![All 13 Learn You Node.js exercises completed](learnyounode-completed.png)
 
-References
+## References
 
-Node.js Documentation
-Node.js HTTP Module
-Node.js File System Module
-Node.js Net Module
-Node.js URL Module
-Node.js Process Module
-Learn You the Node.js for Much Win!
-through2-map npm Package
+- [Node.js Documentation](https://nodejs.org/api/)
+- [Node.js HTTP Module](https://nodejs.org/api/http.html)
+- [Node.js File System Module](https://nodejs.org/api/fs.html)
+- [Node.js Net Module](https://nodejs.org/api/net.html)
+- [Node.js URL Module](https://nodejs.org/api/url.html)
+- [Node.js Process Module](https://nodejs.org/api/process.html)
+- [Learn You the Node.js for Much Win!](https://github.com/workshopper/learnyounode)
+- [through2-map npm Package](https://www.npmjs.com/package/through2-map)
