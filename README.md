@@ -7,3 +7,14 @@ Throughout these exercises, I practiced using Node.js to work with files, handle
 All 13 exercises have been completed and successfully passed the learnyounode verify tests.
 
 ![All 13 Learn You Node.js exercises completed](learnyounode-completed.png)
+
+References
+
+Node.js Documentation
+Node.js HTTP Module
+Node.js File System Module
+Node.js Net Module
+Node.js URL Module
+Node.js Process Module
+Learn You the Node.js for Much Win!
+through2-map npm Package
